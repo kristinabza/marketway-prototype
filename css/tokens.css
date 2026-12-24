@@ -1,0 +1,10 @@
+/* Токены: единственное место, где задаются цвета, радиусы, шрифт и отступы */
+:root{
+  --ink:#0e1c31; --accent:#c4532f; --accent-hover:#ab4525; --accent-on-dark:#f08a62;
+  --bg:#fafafa; --surface:#e7e9ed; --line:#cdd2da; --muted:#5d687a; --on-dark-muted:#c3cad6; --error:#b3261e;
+  --font:Onest,system-ui,sans-serif;
+  --space-1:8px; --space-2:16px; --space-3:24px; --space-4:40px; --space-5:64px;
+  --space-section:clamp(72px,9vw,120px);
+  --rc:8px; --r:20px;
+  --w:1360px; --g:max(16px,3vw); --side:max(var(--g),calc((100% - var(--w))/2));
+}

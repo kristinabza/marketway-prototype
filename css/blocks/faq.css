@@ -1,0 +1,10 @@
+/* faq */
+.faq{display:grid;gap:48px;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:20px;text-wrap:pretty}
+.faq>div:first-child{grid-column:span 4}
+.faq>div+div{grid-column:span 8}
+@media(max-width:900px){
+  .faq{grid-template-columns:minmax(0,1fr)}
+  .faq>div:first-child,.faq>div+div{grid-column:auto}
+}

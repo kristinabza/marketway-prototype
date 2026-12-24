@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru" class="loading">
+<meta charset="utf-8">
+<title>Marketway: лендинг</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="claude:search"
+	content="Прототип первого экрана: коробки едут по конвейеру на складе. При наведении или нажатии на коробку лента останавливается и появляется карточка товара.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/blocks/base.css">
+<link rel="stylesheet" href="css/blocks/header.css">
+<link rel="stylesheet" href="css/blocks/hero.css">
+<link rel="stylesheet" href="css/blocks/services.css">
+<link rel="stylesheet" href="css/blocks/stages.css">
+<link rel="stylesheet" href="css/blocks/cases.css">
+<link rel="stylesheet" href="css/blocks/calculator.css">
+<link rel="stylesheet" href="css/blocks/faq.css">
+<link rel="stylesheet" href="css/blocks/form.css">
+<link rel="stylesheet" href="css/blocks/footer.css">
+<link rel="stylesheet" href="css/components.css">
+<div class="pre" id="pre" role="status" aria-live="polite" aria-label="Загружаем страницу">
+	<span class="pre-logo" aria-hidden="true">market<b>way</b></span>
+	<span class="pre-bar" aria-hidden="true"><i></i></span>
+	<span class="pre-txt" aria-hidden="true">Собираем груз <b id="prePct">0%</b></span>
+</div>
+<noscript><style>html.loading{overflow:auto}.pre{display:none}</style></noscript>
+<nav><a class="logo" href="#">market<b>way</b></a><button class="burger" type="button" aria-label="Открыть меню"
+		aria-expanded="false" aria-controls="menu"><span></span></button>
+	<div class="links" id="menu"><a href="#serv">Услуги</a><a href="#path">Этапы</a><a href="#cases">Кейсы</a><a
+			href="#calc">Стоимость</a><a href="#faq">Вопросы</a><a class="btn" href="#start">Получить расчёт</a></div>
+</nav>
+<main>
+	<section>
+		<div class="tx">
+			<div class="tags"><i>Выкуп</i><i>Доставка</i><i>Маркировка</i><i>Импорт</i></div>
+			<h1>От производителя <br>в&nbsp;Китае <span>до маркетплейса</span></h1>
+			<p>Выкупим товар, проверим и промаркируем в Гуанчжоу, оформим импорт и довезём до склада маркетплейса. Цену
+				доставки узнаете до отправки.</p>
+			<a class="btn" href="#calc">Рассчитать стоимость</a>
+		</div>
+		<ul>
+			<li><b>9 лет</b>работаем с Китаем</li>
+			<li><b>1 400+</b>грузов доставлено с 2017 года</li>
+			<li><b>20 дней</b>в среднем занимает белая доставка</li>
+		</ul>
+	</section>
+	<div id="s">
+		<div id="t"></div>
+		<div id="c"><img src="assets/img/f46wzxa6.png" alt="Настольная лампа">Настольная лампа<strong>1 890
+				₽</strong><span>Купить</span></div>
+	</div>
+</main>
+<section class="sec" id="serv">
+	<div class="kit">
+		<div>
+			<header class="hd">
+				<h2>Поручите нам всё <span>или только часть</span></h2>
+			</header>
+			<div class="presets" role="group" aria-label="Готовые наборы услуг">
+				<button class="preset" type="button" data-set="all" aria-pressed="true">Всё под ключ</button>
+				<button class="preset" type="button" data-set="logi" aria-pressed="false">Только логистика и таможня</button>
+			</div>
+			<div class="opts">
+				<label class="opt"><input type="checkbox" checked value="Выкуп"><span><b>Выкуп</b><small>Находим поставщика и
+							оплачиваем партию</small></span></label>
+				<label class="opt"><input type="checkbox" checked value="Проверка"><span><b>Проверка</b><small>Ищем брак до отправки
+							на складе в Гуанчжоу</small></span></label>
+				<label class="opt"><input type="checkbox" checked value="Маркировка"><span><b>Маркировка</b><small>Клеим коды и
+							этикетки под требования маркетплейса</small></span></label>
+				<label class="opt"><input type="checkbox" checked value="Доставка"><span><b>Доставка</b><small>Подбираем маршрут по
+							сроку и бюджету</small></span></label>
+				<label class="opt"><input type="checkbox" checked value="Импорт"><span><b>Импорт</b><small>Готовим документы и
+							проходим таможню</small></span></label>
+			</div>
+		</div>
+		<div class="crate">
+			<div class="ph-box"><img src="assets/img/de9fb518.png" alt="Открытая коробка с выбранными услугами">
+				<div class="stks"></div>
+			</div>
+			<div class="cta">
+				<p class="pick" aria-live="polite"><span class="pick-ok" aria-hidden="true">✓</span>Выбрано: <b
+						id="pickN">5 из 5</b> услуг · <b id="pickName">Полный цикл под ключ</b></p>
+				<button class="btn" type="button" id="go">Получить расчёт <span aria-hidden="true">→</span></button>
+			</div>
+		</div>
+	</div>
+</section>
+<section class="sec" id="path">
+	<header class="hd">
+		<h2>Пять шагов <span>от фабрики до продажи</span></h2>
+		<p>Смотрите, что мы делаем на каждом этапе.</p>
+	</header>
+	<div class="trk">
+		<div class="pin-s dark">
+			<div class="stage" aria-live="polite">
+				<div>
+					<div class="num" id="sn">1</div>
+					<h3 id="st"></h3>
+					<p id="sd"></p>
+					<div class="get"><small>Вы получаете</small><b id="sg"></b></div>
+				</div>
+				<div class="vis">
+					<div class="gray" id="sp"></div>
+					<div class="pc"><img data-s="0" src="assets/img/f46wzxa6.png" alt=""><b data-s="1">Настольная лампа</b><i
+							data-s="2"></i><strong data-s="3">1 890 ₽</strong><span data-s="4">Купить</span></div>
+				</div>
+			</div>
+			<div class="belt">
+				<div class="par"><img src="assets/img/017d0a8s.png" alt=""></div>
+				<div class="stops"></div>
+			</div>
+		</div>
+	</div>
+	<ol class="steps-m"></ol>
+</section>
+<section class="sec stack" id="cases">
+	<header>
+		<h2>Что мы <span>уже возили</span></h2>
+		<p>Примеры партий и сроки по каждой.</p>
+	</header>
+	<div>
+		<article class="cs"><b class="tab">Лампы</b>
+			<div class="gray"><img src="assets/img/lamps.jpg" alt="Настольные лампы"></div>
+			<div>
+				<h3>Настольные лампы</h3>
+				<p>300 ламп из Гуанчжоу. Проверили каждую на брак, усилили упаковку и отправили белой доставкой.</p><strong>24
+					дня</strong>
+				<p>от выкупа до склада маркетплейса</p><a class="btn" href="#calc">Рассчитать стоимость</a>
+			</div>
+		</article>
+		<article class="cs"><b class="tab">Рюкзаки</b>
+			<div class="gray"><img src="assets/img/backpacks.jpg" alt="Рюкзаки"></div>
+			<div>
+				<h3>Рюкзаки</h3>
+				<p>800 рюкзаков в трёх цветах. Промаркировали и разложили по поставкам для склада площадки.</p><strong>22
+					дня</strong>
+				<p>от выкупа до склада маркетплейса</p><a class="btn" href="#calc">Рассчитать стоимость</a>
+			</div>
+		</article>
+		<article class="cs"><b class="tab">Игрушки</b>
+			<div class="gray"><img src="assets/img/toys.jpg" alt="Игрушки"></div>
+			<div>
+				<h3>Игрушки</h3>
+				<p>Мягкие игрушки, 500 штук. Проверили швы и документы на товар, довезли ускоренной доставкой.</p><strong>15
+					дней</strong>
+				<p>от выкупа до склада маркетплейса</p><a class="btn" href="#calc">Рассчитать стоимость</a>
+			</div>
+		</article>
+	</div>
+</section>
+<section class="sec calc dark" id="calc">
+	<div>
+		<h2>Прикиньте стоимость <span>доставки</span></h2>
+		<p class="say">Везу <select id="cat" aria-label="Категория">
+				<option>товары для дома</option>
+				<option>электронику</option>
+				<option>одежду</option>
+			</select><br>весом <em><span id="kg">200</span> кг</em></p><input type="range" id="w" aria-label="Вес, кг"
+			min="50" max="2000" step="50" value="200">
+		<div class="range"><span>50 кг</span><span>2 000 кг</span></div>
+		<p class="fine">Расчёт предварительный. Точную цену назовём после проверки товара.</p>
+	</div>
+	<div>
+		<div class="tks"><label class="tk"><input type="radio" name="m" value="3" checked><i></i><span>Белая
+					доставка</span><output id="o3"></output><span class="days">около 20 дней</span><small
+					id="k3"></small></label><label class="tk"><input type="radio" name="m"
+					value="5"><i></i><span>Ускоренная</span><output id="o5"></output><span class="days">около 12 дней</span><small
+					id="k5"></small></label></div><a class="btn" href="#start" id="send">Получить расчёт</a>
+	</div>
+</section>
+<section class="sec faq" id="faq">
+	<div>
+		<h2>Частые <span>вопросы</span></h2>
+		<p>Не нашли свой вопрос? <a href="#start"><u>Напишите нам</u></a>.</p>
+	</div>
+	<div>
+		<details name="f">
+			<summary>Какая минимальная партия?</summary>
+			<p>Берём партии от 50 кг. Если товара меньше, напишите нам: подскажем, как объединить заказы.</p>
+		</details>
+		<details name="f">
+			<summary>Когда я узнаю стоимость?</summary>
+			<p>Предварительную сразу в калькуляторе, точную после того, как узнаем товар, вес и объём. До отправки груза.</p>
+		</details>
+		<details name="f">
+			<summary>Что будет, если придёт брак?</summary>
+			<p>Пришлём фото и видео. Вы решаете: заменить у поставщика, вернуть или отправить как есть.</p>
+		</details>
+		<details name="f">
+			<summary>Какие документы я получу?</summary>
+			<p>Договор, инвойс, упаковочный лист, таможенную декларацию и закрывающие документы.</p>
+		</details>
+	</div>
+</section>
+<section class="sec" id="start">
+	<div class="dark fin">
+		<header>
+			<h2>Узнайте цену и срок <span>вашей партии</span></h2>
+			<p>Оставьте контакт, остальное уточним вместе</p>
+		</header>
+		<form><label>Телефон или Telegram<input id="f2" required placeholder="+7 900 000-00-00 или @username"
+					pattern="\+?[\d\s\(\)\-]{10,}|@[A-Za-z0-9_]{4,}" title="Номер телефона или @username в Telegram"></label>
+			<p class="know">Если уже знаете, что нужно <small>(необязательно)</small></p>
+			<textarea id="f1" rows="2" aria-label="Что хотите привезти"
+				placeholder="Ссылки или названия товаров и примерное количество"></textarea>
+			<fieldset class="chips" aria-label="Услуги"><label class="chip"><input type="checkbox"
+						value="Выкуп">Выкуп</label><label class="chip"><input type="checkbox"
+						value="Проверка">Проверка</label><label class="chip"><input type="checkbox"
+						value="Маркировка">Маркировка</label><label class="chip"><input type="checkbox"
+						value="Доставка">Доставка</label><label class="chip"><input type="checkbox"
+						value="Импорт">Импорт</label></fieldset>
+			<p class="add" hidden><output id="need"></output></p><button class="btn">Получить расчёт</button><span
+				role="status"></span>
+		</form>
+		<div class="dock">
+			<div class="pack"><img src="assets/img/q5h5q7d5.png" alt=""><img src="assets/img/fb2zb575.png" alt=""><span
+					class="tag">market<em>way</em></span></div>
+		</div>
+	</div>
+</section>
+<footer><b>marketway</b><span>Выкуп и доставка товаров из Китая для маркетплейсов</span><a href="#">Telegram</a><a
+		href="#">Политика конфиденциальности</a></footer>
+
+<script src="js/hero.js"></script>
+<script src="js/sections.js"></script>
+<script src="js/typography.js"></script>
+<script src="js/man.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/preload.js"></script>
+
+</html>

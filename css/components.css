@@ -1,0 +1,25 @@
+/* Компоненты и состояния. Новые блоки собираются из этих классов */
+.btn{display:inline-block;border:2px solid var(--accent);background:var(--accent);color:#fff;font:600 15px var(--font);padding:12px var(--space-3);border-radius:var(--rc);cursor:pointer;text-align:center}
+.btn:hover,.btn.is-hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.btn:active,.btn.is-active{transform:translateY(1px)}
+.btn:disabled{background:var(--surface);border-color:var(--surface);color:var(--muted);cursor:default;transform:none}
+.btn--secondary{background:transparent;border-color:currentColor;color:var(--ink)}
+.btn--secondary:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.dark .btn--secondary{color:#fff}
+:focus-visible,.is-focus{outline:3px solid var(--accent);outline-offset:3px}
+.field{display:block;font-weight:600}
+.field input,.field textarea{display:block;width:100%;box-sizing:border-box;margin-top:var(--space-1);font:400 16px var(--font);padding:14px;border:1px solid var(--line);border-radius:var(--rc)}
+input:user-invalid,textarea:user-invalid,.field .is-error{outline:2px solid var(--error);outline-offset:0}
+input:disabled,textarea:disabled{background:var(--surface);color:var(--muted)}
+.tag{}
+.tags i{font-style:normal;font-size:14px;border:1px solid currentColor;border-radius:99px;padding:.35em 1em}
+/* Прелоудер: страница открывается после загрузки шрифтов и картинок */
+html.loading{overflow:hidden}
+.pre{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:var(--space-3);background:var(--ink);color:#fff;text-align:center;transition:opacity .45s ease,visibility .45s ease}
+.pre.done{opacity:0;visibility:hidden;pointer-events:none}
+.pre-logo{font:700 clamp(34px,5vw,56px)/1 var(--font);letter-spacing:-.02em;color:var(--accent);animation:pre-in .5s both}
+.pre-logo b{color:#fff}
+.pre-bar{display:block;width:min(240px,46vw);height:4px;border-radius:2px;background:#ffffff26;overflow:hidden}
+.pre-bar i{display:block;height:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--l,0));transition:transform .3s ease}
+.pre-txt{display:flex;gap:8px;align-items:baseline;font-size:14px;color:var(--on-dark-muted)}
+.pre-txt b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}

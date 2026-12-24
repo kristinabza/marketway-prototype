@@ -1,0 +1,25 @@
+/* header */
+nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:12px var(--side);border:0;margin-bottom:0;padding-block:12px}
+nav .logo{font-size:30px;font-weight:700;margin-right:auto;color:var(--accent);padding:0}
+.logo b{color:var(--ink)}
+nav .links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+nav .cta{border-bottom:2px solid var(--accent)}
+nav a:not(.logo,.btn){border-bottom:2px solid #0000;padding:4px 0}
+nav a.cur{border-color:var(--accent)!important}
+.burger{display:none}
+@media(max-width:900px){
+  nav{flex-wrap:nowrap;gap:12px;padding:12px var(--side)}
+  .burger{display:grid;place-items:center;width:44px;height:44px;flex:0 0 auto;margin:0 -10px 0 0;padding:0;border:0;border-radius:var(--rc);background:none;color:var(--ink);cursor:pointer}
+  .burger span,.burger span:before,.burger span:after{display:block;width:22px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s,opacity .2s,background .2s}
+  .burger span{position:relative}
+  .burger span:before,.burger span:after{content:"";position:absolute;left:0}
+  .burger span:before{top:-7px}
+  .burger span:after{top:7px}
+  nav.open .burger span{background:#0000}
+  nav.open .burger span:before{transform:translateY(7px) rotate(45deg)}
+  nav.open .burger span:after{transform:translateY(-7px) rotate(-45deg)}
+  nav .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:4px var(--side) 16px;box-shadow:0 16px 32px #0000001a}
+  nav.open .links{display:flex}
+  nav .links a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  nav .links .btn{margin-top:12px}
+}

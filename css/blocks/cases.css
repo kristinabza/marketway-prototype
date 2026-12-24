@@ -1,0 +1,28 @@
+/* cases */
+.stack{display:grid;gap:48px;align-items:start;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.stack>header{position:sticky;top:100px;grid-column:span 4}
+.cs{position:sticky;top:100px;display:grid;gap:32px;background:#fff;border:1px solid var(--line);border-radius:var(--r);margin-bottom:24vh;grid-template-columns:1fr 1fr;row-gap:0;padding:0 24px 24px;margin:0 32px 30vh;transform:none;box-shadow:0 -8px 24px #0e1c3114;margin-inline:0;min-height:0}
+.cs:nth-child(2){top:156px;margin-inline:16px}
+.cs:nth-child(3){top:212px;margin:0}
+.cs strong{display:block;font-size:48px;margin-top:8px}
+.stack>div{grid-column:span 8}
+.cs:nth-child(1){top:100px}
+.cs>.tab{grid-column:1/-1;height:56px;line-height:56px;font-size:20px}
+.cs h3{margin-top:0;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cs:nth-child(n){margin-inline:0;min-height:0}
+.cs .gray{min-height:0}
+.cs p{margin:8px 0}
+.cs .btn{margin-top:8px}
+@media(max-width:900px){
+  .stack{grid-template-columns:minmax(0,1fr)}
+  .cs{position:static;margin-bottom:16px;grid-template-columns:1fr;margin:0 0 16px}
+  .stack>header{position:static;grid-column:auto}
+  .stack>div{grid-column:auto}
+  .cs:nth-child(n){grid-template-columns:1fr;margin:0 0 16px}
+}
+@media(min-width:901px){
+  /* стек вкладок: шаг 56px = высота .tab; видимый зазор между карточками — var(--space-3) (схлопывание нижнего отступа с отрицательным верхним), а нижние отступы кратны шагу, чтобы при уходе секции вкладки расходились веером */
+  .cs{height:clamp(360px,calc(100vh - 236px),440px);grid-template-rows:56px minmax(0,1fr);margin:0 0 112px}
+  .cs:nth-child(2){margin:calc(var(--space-3) - 112px) 0 56px}
+  .cs:nth-child(3){margin:calc(var(--space-3) - 56px) 0 0}
+}
