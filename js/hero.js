@@ -1,4 +1,7 @@
+// Первый экран: лента коробок с товарами. Всё внутри IIFE, чтобы имена не попадали в глобальную область
+(() => {
 const s=document.getElementById('s'),c=document.getElementById('c'),t=document.getElementById('t'),N=5,B=[];
+if(!s||!c||!t)return;
 const BOX='assets/img/fb2zb575.png';
 // Фото товаров: впишите ссылку в img. Названия и цены пока примерные.
 const P = [{
@@ -55,3 +58,4 @@ if(document.documentElement.classList.contains('loading')){
   addEventListener('app:ready',demo,{once:true});
   setTimeout(()=>{document.documentElement.classList.remove('loading');document.getElementById('pre')?.remove();demo()},9000)
 }else demo();
+})();
