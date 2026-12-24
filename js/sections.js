@@ -1,3 +1,5 @@
+// Этапы, мобильный аккордеон, калькулятор и форма. Всё внутри IIFE, чтобы имена не попадали в глобальную область
+(() => {
 // Фото этапов: впишите пути, например 'assets/img/step-1.jpg'
 const STEP_PHOTOS = ['assets/img/step-1.jpg', 'assets/img/step-2.jpg', 'assets/img/step-3.jpg', 'assets/img/step-4.jpg', 'assets/img/step-5.jpg'];
 
@@ -180,3 +182,4 @@ document.querySelector('form').onsubmit = e => {
     pk.classList.add('back')
   }, 2000)
 };
+})();
